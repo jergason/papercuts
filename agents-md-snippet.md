@@ -3,7 +3,9 @@ Paste this into your project's `AGENTS.md` or `CLAUDE.md` so robots log papercut
 ```markdown
 # Log repo papercuts
 
-When you hit a small friction caused by this repository that could be fixed by a change to a version-controlled file (code, tests, scripts, config, docs), log it to `PAPERCUTS.md` via `papercuts -m <model> 'message'`.
+When you hit a small friction, log it to `PAPERCUTS.md` via `papercuts -m <model> 'message'` only if it still needs a change to a version-controlled file in this repository (code, tests, scripts, config, docs).
+
+Check the current working tree before logging. Skip anything already fixed, even if the fix is still uncommitted. If you log a problem and fix it later in the same task, remove your entry. If you only worked around it, log the problem the next person would still hit.
 
 In one or two sentences, name the affected command, path, or subsystem and describe the likely repo-local improvement when apparent.
 
